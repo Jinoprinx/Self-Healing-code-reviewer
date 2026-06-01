@@ -1,0 +1,34 @@
+[tool.poetry]
+name = "self-healing-code-reviewer"
+version = "1.0.0"
+description = "Autonomous AI Pull Request reviewer and self-healing test generation agent."
+authors = ["JinoPrinx"]
+readme = "README.md"
+packages = [{include = "reviewer", from = "src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+fastapi = "^0.111.0"
+uvicorn = "^0.30.0"
+sqlalchemy = "^2.0.30"
+aiosqlite = "^0.20.0"
+pydantic = "^2.7.0"
+pydantic-settings = "^2.2.0"
+chromadb = "^0.5.0"
+langchain-core = "^0.2.0"
+langchain-community = "^0.2.0"
+langchain-anthropic = "^0.1.0"
+langchain-openai = "^0.1.0"
+PyGithub = "^2.3.0"
+langgraph = "^0.0.60"
+httpx = "^0.27.0"
+tenacity = "^8.3.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.2.0"
+pytest-asyncio = "^0.23.0"
+pytest-mock = "^3.14.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
